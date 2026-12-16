@@ -3,12 +3,11 @@
 A 3D Hospital Scene developed using **Unity 6 and C#**,
 Developed a Academic Practical Project for Game Development Module covering (VR,AR,MR).
 
- ## Screenshots
+ ## Inside Overview
 
 <p align="center">
   <img src="images/Scene2.png" width="800" alt="Laboratory Scene 2">
 </p>
-## Screenshots
 
 <p align="center">
   <img src="images/Scene3.png" width="800" alt="Laboratory Scene 3">
