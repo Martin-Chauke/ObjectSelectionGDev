@@ -12,8 +12,7 @@ Developed a Academic Practical Project for Game Development Module covering (VR,
 <p align="center">
   <img src="images/Scene3.png" width="800" alt="Laboratory Scene 3">
 </p>
-![Scene 3](images/Scene2.png)
-![Scene 3](images/Scene3.png)
+
 
 ## Features
 - Interactive 3D hospital environment.
