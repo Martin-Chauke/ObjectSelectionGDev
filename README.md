@@ -3,6 +3,8 @@
 A 3D Hospital Scene developed using **Unity 6 and C#**,
 Developed a Academic Practical Project for Game Development Module covering (VR,AR,MR).
 
+![Scene 3](images/Scene3.png)
+
 ## Features
 - Interactive 3D hospital environment.
 - Select and manipulate laboratory objects.
